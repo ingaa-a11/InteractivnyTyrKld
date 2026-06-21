@@ -1,0 +1,148 @@
+body{
+     background-image: url('img/Фон.png');
+    /* Укажите путь к вашей картинке */
+    background-size: cover;
+    /* Подгоняет изображение по размеру экрана */
+    background-position: center;
+    /* Центрирует изображение */
+    background-repeat: no-repeat;
+    /* Запрещает повторение изображения */
+}
+.review-block {
+    margin: 50px auto;
+    width: 55%;
+    max-width: 900px;
+    background-image: url("img/admin.png");
+      background-size: cover;
+   
+    background-position: center;
+   
+    background-repeat: no-repeat;
+    
+    border: 1px solid black;
+    border-radius: 50px;
+    padding-left: 20px;
+     padding-right: 20px;
+     box-shadow:#333333a8 -12px 8px 10px 0px;
+  
+}
+.review-block>h2{
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding-top: 10px;
+     padding-bottom: 10px;
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: #333333a8 -12px 8px 5px 0px ;
+    font-size: 26px;
+ 
+}
+
+
+.review-form textarea {
+    width: 95%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: 1px solid black;
+    background: #ffffff;
+    box-shadow: #333333a8 -12px 8px 5px 0px;
+    transition: border-color 0.3s ease;
+    font-family: "Cormorant Garamond", serif; /* Шрифт как у кнопки */
+    font-size: 20px;
+   
+}
+
+
+
+.textAR {
+    border: 1px solid black;
+    background: #bdbcbc48;
+    width: 350px;
+    height: 150px;
+    border-radius: 20px;
+    box-shadow: #333333a8 -12px 8px 5px 0px;
+}
+
+.review {
+    border: 1px solid black;
+    background: #ffffff;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 10px;
+    position: relative;
+    color: rgb(0, 0, 0);
+    box-shadow: #333333a8 -12px 8px 5px 0px;
+    font-size: 20px;
+    margin-top: 30px;
+    transition: border-color 0.3s ease, transform 0.2s ease; /* Плавный переход для рамки */
+}
+
+.review:hover {
+    border: none;
+   
+    transform: translateY(-5px); /* Подъем блока отзыва при наведении */
+}
+
+button.submit_review {
+   
+    font-family: "Cormorant Garamond", serif;
+    box-shadow: #333333a8 -12px 8px 5px 0px;
+    border-radius: 10px;   
+    padding: 5px 5px; /* Увеличенные отступы */
+    width: 180px; /* Увеличенная ширина */
+    height: 50px; /* Увеличенная высота */
+    background: #ffffff;
+    color: #000;
+    border: none;
+    cursor: pointer;
+    justify-content: center;
+    transition: border-color 0.3s ease; /* Плавный переход для рамки */
+    font-family: "Cormorant Garamond", serif; /* Шрифт для текста кнопки */
+    font-size: 18px;
+     border: 1px solid black;
+     font-weight: bold;
+    
+}
+button.submit_review:hover {
+    border: none;
+ 
+   
+}
+
+.review strong {
+    color: #000000;
+}
+
+.delete-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: red;
+    color: rgb(0, 0, 0);
+    border: none;
+    padding: 5px 8px;
+    cursor: pointer;
+    transition: background 0.3s ease; /* Плавный переход */
+}
+
+.delete-btn:hover {
+    background: darkred; /* Цвет фона кнопки удаления при наведении */
+}
+
+.message {
+    font-weight: bold;
+    margin: 10px 0;
+    color: rgb(255, 255, 255);
+    font-size: 30px;
+}
+.reviews-container {
+    display: grid; /* Включаем Grid для отзывов */
+    grid-template-columns: repeat(2, 1fr); /* Создаем 2 колонки равной ширины */
+    gap: 20px; /* Отступы между отзывами */
+    font-weight: bold;
+}
+a{
+   text-decoration: none;
+    color: #000;
+}
